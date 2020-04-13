@@ -5,6 +5,7 @@ If you have some additional queries you want to add, please add them here.
 
 ## Find all research objects (preprint papers)
 
+```
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 prefix schema: <http://schema.org/>
 
@@ -12,9 +13,10 @@ SELECT DISTINCT ?s
 WHERE {
   ?s a schema:ScholarlyArticle, owl:NamedIndividual .
 }
-
+```
 ## Find scholarly information associated with the top 50 research objects
 
+```
 prefix covid: <http://knowledge.jpl.nasa.gov/COVID-19/>
 prefix obj: <http://knowledge.jpl.nasa.gov/COVID-19/000b7d1517ceebb34e1e3e817695b6de03e2fa78>
 prefix owl: <http://www.w3.org/2002/07/owl#>
@@ -31,9 +33,11 @@ WHERE {
   ?s schema:headline ?headline .
 }
 LIMIT 50
+```
 
 ## Find top 50 all authors who have published research on CHEBI protein complexes.
 
+```
 prefix covid: <http://knowledge.jpl.nasa.gov/COVID-19/>
 prefix obj: <http://knowledge.jpl.nasa.gov/COVID-19/000b7d1517ceebb34e1e3e817695b6de03e2fa78>
 prefix owl: <http://www.w3.org/2002/07/owl#>
@@ -49,3 +53,4 @@ WHERE {
   ?author schema:familyName ?family_name .
 }
 LIMIT 50
+```
