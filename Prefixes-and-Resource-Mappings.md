@@ -2,6 +2,8 @@
 This page provides documentation on **prefixes** and **predicates** used within the COVID-19 knowledge graph.
 
 ## Prefixes
+The following prefixes are used to **_DEFINE_** resources within the knowledge graph
+
 
 | Prefix | Expansion                                   | Description                                                                                                                    |
 |--------|---------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
@@ -11,4 +13,4 @@ This page provides documentation on **prefixes** and **predicates** used within 
 | schema | http://schema.org/                          | Base schema.org IRI facilitating definitions e.g. schema:ScholarlyArticle                                                                                                         |
 
 ## Predicates
-
+The following resources are used to **_LINK_** resources within the knowledge graph
